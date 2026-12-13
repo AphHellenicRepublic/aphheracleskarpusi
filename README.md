@@ -24,4 +24,4 @@
   <img src="https://files.catbox.moe/gfyums.jpg" alt="Bull-Leaping Fresco" width="100%" />
 </div>
 
-<small> ⚠️ hello, I do not have any socials to chat with because I use a borrowed gadget, meaning I have limited spaces and time. and yes I have my own accounts but I like keeping my personal things private. </small>
+<small> ⚠️❗ hello, I do not have any socials to chat with because I use a borrowed gadget, meaning I have limited spaces and time. and yes I have my own accounts but I like keeping my personal things private. </small>
